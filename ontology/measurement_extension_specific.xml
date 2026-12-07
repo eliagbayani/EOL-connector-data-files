@@ -51,4 +51,6 @@
 
 <!-- For TraitBank datasets - Aquatic Ecology -->
 <property name="Q1759450"    namespace="https://www.wikidata.org/entity/" qualName="https://www.wikidata.org/entity/Q1759450" dc:description="Q1759450"/>
+<!-- For TraitBank datasets - Botany Literature -->
+<property name="UBERON_0000061" namespace="http://purl.obolibrary.org/obo/terms/" qualName="http://purl.obolibrary.org/obo/UBERON_0000061" dc:description="UBERON_0000061"/>
 </extension>
